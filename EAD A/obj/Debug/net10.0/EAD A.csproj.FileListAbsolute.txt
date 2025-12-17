@@ -1,0 +1,14 @@
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\bin\Debug\net10.0\EAD A.exe
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\bin\Debug\net10.0\EAD A.deps.json
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\bin\Debug\net10.0\EAD A.runtimeconfig.json
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\bin\Debug\net10.0\EAD A.dll
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\bin\Debug\net10.0\EAD A.pdb
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\obj\Debug\net10.0\EAD A.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\obj\Debug\net10.0\EAD A.AssemblyInfoInputs.cache
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\obj\Debug\net10.0\EAD A.AssemblyInfo.cs
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\obj\Debug\net10.0\EAD A.csproj.CoreCompileInputs.cache
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\obj\Debug\net10.0\EAD A.dll
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\obj\Debug\net10.0\refint\EAD A.dll
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\obj\Debug\net10.0\EAD A.pdb
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\obj\Debug\net10.0\EAD A.genruntimeconfig.cache
+C:\Users\Rodrigo\OneDrive\Área de Trabalho\EAD A\obj\Debug\net10.0\ref\EAD A.dll
